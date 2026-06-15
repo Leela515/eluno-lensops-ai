@@ -1,0 +1,1 @@
+reservation_id,order_id,inventory_id,eye,quantity,source_store,destination_store,fulfillment_type,status,on_hand_at_reservation,available_before_reservation,reserved_at,consumed_at,released_at

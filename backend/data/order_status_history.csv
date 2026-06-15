@@ -1,0 +1,594 @@
+history_id,order_id,status,changed_at,changed_by,delay_reason,notes
+HIST-00001,EL-1001,Order Created,2026-06-14T11:02:37,Lab Team,,Order moved to Order Created
+HIST-00002,EL-1001,Inventory Check,2026-06-14T16:02:37,System,,Order moved to Inventory Check
+HIST-00003,EL-1001,Lens Allocation,2026-06-14T19:02:37,Lab Team,,Order moved to Lens Allocation
+HIST-00004,EL-1001,Lab Processing,2026-06-15T00:02:37,Store Staff,,Order moved to Lab Processing
+HIST-00005,EL-1001,Coating,2026-06-15T07:02:37,Store Staff,,Order moved to Coating
+HIST-00006,EL-1001,Frame Fitting,2026-06-15T14:02:37,Ops Team,External supplier lead time,Order moved to Frame Fitting
+HIST-00007,EL-1002,Order Created,2026-06-10T01:02:37,Store Staff,,Order moved to Order Created
+HIST-00008,EL-1002,Inventory Check,2026-06-10T07:02:37,System,,Order moved to Inventory Check
+HIST-00009,EL-1002,Lens Allocation,2026-06-10T11:02:37,System,,Order moved to Lens Allocation
+HIST-00010,EL-1002,Lab Processing,2026-06-10T20:02:37,Store Staff,,Order moved to Lab Processing
+HIST-00011,EL-1002,Coating,2026-06-10T23:02:37,Store Staff,,Order moved to Coating
+HIST-00012,EL-1002,Frame Fitting,2026-06-11T05:02:37,Ops Team,,Order moved to Frame Fitting
+HIST-00013,EL-1002,Quality Check,2026-06-11T09:02:37,System,,Order moved to Quality Check
+HIST-00014,EL-1003,Order Created,2026-06-14T04:02:37,Lab Team,,Order moved to Order Created
+HIST-00015,EL-1004,Order Created,2026-06-14T12:02:37,Lab Team,,Order moved to Order Created
+HIST-00016,EL-1004,Inventory Check,2026-06-14T15:02:37,Store Staff,,Order moved to Inventory Check
+HIST-00017,EL-1004,Lens Allocation,2026-06-14T20:02:37,System,,Order moved to Lens Allocation
+HIST-00018,EL-1004,Lab Processing,2026-06-15T05:02:37,Store Staff,QC failure triggered rework,Order moved to Lab Processing
+HIST-00019,EL-1004,Rework Required,2026-06-15T07:02:37,QC Team,QC failure triggered rework,Lens sent back for rework
+HIST-00020,EL-1005,Order Created,2026-06-14T07:02:37,System,,Order moved to Order Created
+HIST-00021,EL-1005,Inventory Check,2026-06-14T17:02:37,Store Staff,,Order moved to Inventory Check
+HIST-00022,EL-1005,Lens Allocation,2026-06-15T03:02:37,Ops Team,,Order moved to Lens Allocation
+HIST-00023,EL-1005,Lab Processing,2026-06-15T07:02:37,Lab Team,,Order moved to Lab Processing
+HIST-00024,EL-1006,Order Created,2026-06-14T16:02:37,Store Staff,,Order moved to Order Created
+HIST-00025,EL-1006,Inventory Check,2026-06-14T23:02:37,Ops Team,,Order moved to Inventory Check
+HIST-00026,EL-1006,Lens Allocation,2026-06-15T07:02:37,Ops Team,,Order moved to Lens Allocation
+HIST-00027,EL-1006,Lab Processing,2026-06-15T10:02:37,Lab Team,,Order moved to Lab Processing
+HIST-00028,EL-1006,Coating,2026-06-15T13:02:37,Store Staff,Lens power not available in-house,Order moved to Coating
+HIST-00029,EL-1007,Order Created,2026-06-14T09:02:37,System,,Order moved to Order Created
+HIST-00030,EL-1007,Inventory Check,2026-06-14T11:02:37,System,,Order moved to Inventory Check
+HIST-00031,EL-1007,Lens Allocation,2026-06-14T18:02:37,Lab Team,Lens power not available in-house,Order moved to Lens Allocation
+HIST-00032,EL-1008,Order Created,2026-06-13T10:02:37,Lab Team,,Order moved to Order Created
+HIST-00033,EL-1008,Inventory Check,2026-06-13T13:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00034,EL-1008,Lens Allocation,2026-06-13T18:02:37,Store Staff,,Order moved to Lens Allocation
+HIST-00035,EL-1008,Lab Processing,2026-06-14T01:02:37,Ops Team,,Order moved to Lab Processing
+HIST-00036,EL-1008,Coating,2026-06-14T03:02:37,Lab Team,,Order moved to Coating
+HIST-00037,EL-1008,Frame Fitting,2026-06-14T13:02:37,Lab Team,,Order moved to Frame Fitting
+HIST-00038,EL-1008,Quality Check,2026-06-14T17:02:37,System,External supplier lead time,Order moved to Quality Check
+HIST-00039,EL-1009,Order Created,2026-06-14T02:02:37,Ops Team,,Order moved to Order Created
+HIST-00040,EL-1010,Order Created,2026-06-14T10:02:37,Store Staff,,Order moved to Order Created
+HIST-00041,EL-1010,Inventory Check,2026-06-14T19:02:37,Store Staff,,Order moved to Inventory Check
+HIST-00042,EL-1010,Lens Allocation,2026-06-15T01:02:37,Ops Team,,Order moved to Lens Allocation
+HIST-00043,EL-1010,Lab Processing,2026-06-15T03:02:37,Ops Team,External supplier lead time,Order moved to Lab Processing
+HIST-00044,EL-1011,Order Created,2026-06-09T21:02:37,Lab Team,,Order moved to Order Created
+HIST-00045,EL-1011,Inventory Check,2026-06-10T03:02:37,System,QC failure triggered rework,Order moved to Inventory Check
+HIST-00046,EL-1011,Rework Required,2026-06-10T05:02:37,QC Team,QC failure triggered rework,Lens sent back for rework
+HIST-00047,EL-1012,Order Created,2026-06-14T04:02:37,System,,Order moved to Order Created
+HIST-00048,EL-1012,Inventory Check,2026-06-14T10:02:37,Store Staff,,Order moved to Inventory Check
+HIST-00049,EL-1012,Lens Allocation,2026-06-14T15:02:37,Lab Team,,Order moved to Lens Allocation
+HIST-00050,EL-1012,Lab Processing,2026-06-14T22:02:37,Store Staff,Premium lens index requires procurement,Order moved to Lab Processing
+HIST-00051,EL-1013,Order Created,2026-06-14T15:02:37,Lab Team,,Order moved to Order Created
+HIST-00052,EL-1013,Inventory Check,2026-06-14T18:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00053,EL-1013,Lens Allocation,2026-06-15T02:02:37,System,Lens power not available in-house,Order moved to Lens Allocation
+HIST-00054,EL-1014,Order Created,2026-06-14T21:02:37,System,QC failure triggered rework,Order moved to Order Created
+HIST-00055,EL-1014,Rework Required,2026-06-14T23:02:37,QC Team,QC failure triggered rework,Lens sent back for rework
+HIST-00056,EL-1015,Order Created,2026-06-14T09:02:37,Ops Team,,Order moved to Order Created
+HIST-00057,EL-1015,Inventory Check,2026-06-14T18:02:37,System,,Order moved to Inventory Check
+HIST-00058,EL-1015,Lens Allocation,2026-06-15T01:02:37,Lab Team,,Order moved to Lens Allocation
+HIST-00059,EL-1015,Lab Processing,2026-06-15T04:02:37,System,External supplier lead time,Order moved to Lab Processing
+HIST-00060,EL-1016,Order Created,2026-06-13T06:02:37,System,,Order moved to Order Created
+HIST-00061,EL-1016,Inventory Check,2026-06-13T10:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00062,EL-1016,Lens Allocation,2026-06-13T17:02:37,Store Staff,QC failure triggered rework,Order moved to Lens Allocation
+HIST-00063,EL-1016,Rework Required,2026-06-13T19:02:37,QC Team,QC failure triggered rework,Lens sent back for rework
+HIST-00064,EL-1017,Order Created,2026-06-12T07:02:37,Lab Team,,Order moved to Order Created
+HIST-00065,EL-1017,Inventory Check,2026-06-12T13:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00066,EL-1017,Lens Allocation,2026-06-12T22:02:37,System,,Order moved to Lens Allocation
+HIST-00067,EL-1017,Lab Processing,2026-06-13T02:02:37,System,,Order moved to Lab Processing
+HIST-00068,EL-1017,Coating,2026-06-13T09:02:37,System,,Order moved to Coating
+HIST-00069,EL-1018,Order Created,2026-06-13T02:02:37,Lab Team,,Order moved to Order Created
+HIST-00070,EL-1018,Inventory Check,2026-06-13T10:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00071,EL-1018,Lens Allocation,2026-06-13T12:02:37,Store Staff,,Order moved to Lens Allocation
+HIST-00072,EL-1018,Lab Processing,2026-06-13T20:02:37,Lab Team,,Order moved to Lab Processing
+HIST-00073,EL-1019,Order Created,2026-06-14T00:02:37,Ops Team,,Order moved to Order Created
+HIST-00074,EL-1019,Inventory Check,2026-06-14T02:02:37,Ops Team,,Order moved to Inventory Check
+HIST-00075,EL-1019,Lens Allocation,2026-06-14T11:02:37,Store Staff,,Order moved to Lens Allocation
+HIST-00076,EL-1019,Lab Processing,2026-06-14T15:02:37,Store Staff,,Order moved to Lab Processing
+HIST-00077,EL-1019,Coating,2026-06-14T20:02:37,Lab Team,,Order moved to Coating
+HIST-00078,EL-1019,Frame Fitting,2026-06-15T03:02:37,System,QC failure triggered rework,Order moved to Frame Fitting
+HIST-00079,EL-1019,Rework Required,2026-06-15T05:02:37,QC Team,QC failure triggered rework,Lens sent back for rework
+HIST-00080,EL-1020,Order Created,2026-06-12T14:02:37,Ops Team,,Order moved to Order Created
+HIST-00081,EL-1020,Inventory Check,2026-06-12T23:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00082,EL-1020,Lens Allocation,2026-06-13T06:02:37,System,,Order moved to Lens Allocation
+HIST-00083,EL-1020,Lab Processing,2026-06-13T09:02:37,Ops Team,,Order moved to Lab Processing
+HIST-00084,EL-1020,Coating,2026-06-13T19:02:37,Lab Team,,Order moved to Coating
+HIST-00085,EL-1020,Frame Fitting,2026-06-14T03:02:37,Lab Team,External supplier lead time,Order moved to Frame Fitting
+HIST-00086,EL-1021,Order Created,2026-06-12T09:02:37,Ops Team,,Order moved to Order Created
+HIST-00087,EL-1021,Inventory Check,2026-06-12T12:02:37,Store Staff,,Order moved to Inventory Check
+HIST-00088,EL-1021,Lens Allocation,2026-06-12T16:02:37,System,,Order moved to Lens Allocation
+HIST-00089,EL-1021,Lab Processing,2026-06-13T02:02:37,System,,Order moved to Lab Processing
+HIST-00090,EL-1021,Coating,2026-06-13T12:02:37,Store Staff,,Order moved to Coating
+HIST-00091,EL-1021,Frame Fitting,2026-06-13T18:02:37,Lab Team,,Order moved to Frame Fitting
+HIST-00092,EL-1022,Order Created,2026-06-14T01:02:37,Ops Team,,Order moved to Order Created
+HIST-00093,EL-1022,Inventory Check,2026-06-14T07:02:37,System,,Order moved to Inventory Check
+HIST-00094,EL-1022,Lens Allocation,2026-06-14T12:02:37,Store Staff,,Order moved to Lens Allocation
+HIST-00095,EL-1022,Lab Processing,2026-06-14T16:02:37,Store Staff,,Order moved to Lab Processing
+HIST-00096,EL-1022,Coating,2026-06-15T01:02:37,Ops Team,,Order moved to Coating
+HIST-00097,EL-1022,Frame Fitting,2026-06-15T10:02:37,Store Staff,,Order moved to Frame Fitting
+HIST-00098,EL-1022,Quality Check,2026-06-15T17:02:37,Lab Team,,Order moved to Quality Check
+HIST-00099,EL-1023,Order Created,2026-06-12T15:02:37,Lab Team,,Order moved to Order Created
+HIST-00100,EL-1023,Inventory Check,2026-06-12T21:02:37,Ops Team,,Order moved to Inventory Check
+HIST-00101,EL-1023,Lens Allocation,2026-06-13T01:02:37,Lab Team,,Order moved to Lens Allocation
+HIST-00102,EL-1023,Lab Processing,2026-06-13T11:02:37,Ops Team,,Order moved to Lab Processing
+HIST-00103,EL-1023,Coating,2026-06-13T14:02:37,Ops Team,,Order moved to Coating
+HIST-00104,EL-1023,Frame Fitting,2026-06-13T18:02:37,Ops Team,,Order moved to Frame Fitting
+HIST-00105,EL-1023,Quality Check,2026-06-14T03:02:37,Store Staff,,Order moved to Quality Check
+HIST-00106,EL-1024,Order Created,2026-06-13T23:02:37,Lab Team,,Order moved to Order Created
+HIST-00107,EL-1024,Inventory Check,2026-06-14T08:02:37,Ops Team,,Order moved to Inventory Check
+HIST-00108,EL-1024,Lens Allocation,2026-06-14T11:02:37,Store Staff,,Order moved to Lens Allocation
+HIST-00109,EL-1024,Lab Processing,2026-06-14T17:02:37,System,,Order moved to Lab Processing
+HIST-00110,EL-1024,Coating,2026-06-15T02:02:37,System,,Order moved to Coating
+HIST-00111,EL-1024,Frame Fitting,2026-06-15T10:02:37,Store Staff,,Order moved to Frame Fitting
+HIST-00112,EL-1024,Quality Check,2026-06-15T14:02:37,Lab Team,,Order moved to Quality Check
+HIST-00113,EL-1024,Dispatch,2026-06-15T17:02:37,System,,Order moved to Dispatch
+HIST-00114,EL-1025,Order Created,2026-06-14T04:02:37,Lab Team,,Order moved to Order Created
+HIST-00115,EL-1025,Inventory Check,2026-06-14T08:02:37,Ops Team,,Order moved to Inventory Check
+HIST-00116,EL-1025,Lens Allocation,2026-06-14T12:02:37,System,,Order moved to Lens Allocation
+HIST-00117,EL-1025,Lab Processing,2026-06-14T22:02:37,Store Staff,,Order moved to Lab Processing
+HIST-00118,EL-1025,Coating,2026-06-15T01:02:37,Ops Team,,Order moved to Coating
+HIST-00119,EL-1026,Order Created,2026-06-14T06:02:37,Ops Team,,Order moved to Order Created
+HIST-00120,EL-1026,Inventory Check,2026-06-14T10:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00121,EL-1026,Lens Allocation,2026-06-14T15:02:37,Lab Team,,Order moved to Lens Allocation
+HIST-00122,EL-1026,Lab Processing,2026-06-15T01:02:37,Lab Team,,Order moved to Lab Processing
+HIST-00123,EL-1026,Coating,2026-06-15T04:02:37,Lab Team,,Order moved to Coating
+HIST-00124,EL-1026,Frame Fitting,2026-06-15T09:02:37,Lab Team,,Order moved to Frame Fitting
+HIST-00125,EL-1026,Quality Check,2026-06-15T13:02:37,Lab Team,,Order moved to Quality Check
+HIST-00126,EL-1027,Order Created,2026-06-13T05:02:37,Store Staff,,Order moved to Order Created
+HIST-00127,EL-1027,Inventory Check,2026-06-13T15:02:37,Ops Team,,Order moved to Inventory Check
+HIST-00128,EL-1027,Lens Allocation,2026-06-13T19:02:37,Ops Team,,Order moved to Lens Allocation
+HIST-00129,EL-1028,Order Created,2026-06-12T01:02:37,Store Staff,,Order moved to Order Created
+HIST-00130,EL-1028,Inventory Check,2026-06-12T03:02:37,Store Staff,,Order moved to Inventory Check
+HIST-00131,EL-1028,Lens Allocation,2026-06-12T05:02:37,Lab Team,,Order moved to Lens Allocation
+HIST-00132,EL-1028,Lab Processing,2026-06-12T10:02:37,System,,Order moved to Lab Processing
+HIST-00133,EL-1028,Coating,2026-06-12T12:02:37,System,,Order moved to Coating
+HIST-00134,EL-1028,Frame Fitting,2026-06-12T22:02:37,Lab Team,,Order moved to Frame Fitting
+HIST-00135,EL-1028,Quality Check,2026-06-13T04:02:37,System,,Order moved to Quality Check
+HIST-00136,EL-1028,Dispatch,2026-06-13T09:02:37,System,,Order moved to Dispatch
+HIST-00137,EL-1029,Order Created,2026-06-13T08:02:37,System,,Order moved to Order Created
+HIST-00138,EL-1029,Inventory Check,2026-06-13T11:02:37,Store Staff,,Order moved to Inventory Check
+HIST-00139,EL-1029,Lens Allocation,2026-06-13T15:02:37,System,,Order moved to Lens Allocation
+HIST-00140,EL-1029,Lab Processing,2026-06-13T23:02:37,System,QC failure triggered rework,Order moved to Lab Processing
+HIST-00141,EL-1029,Rework Required,2026-06-14T01:02:37,QC Team,QC failure triggered rework,Lens sent back for rework
+HIST-00142,EL-1030,Order Created,2026-06-14T16:02:37,Ops Team,,Order moved to Order Created
+HIST-00143,EL-1030,Inventory Check,2026-06-14T23:02:37,Ops Team,,Order moved to Inventory Check
+HIST-00144,EL-1030,Lens Allocation,2026-06-15T06:02:37,Lab Team,,Order moved to Lens Allocation
+HIST-00145,EL-1030,Lab Processing,2026-06-15T13:02:37,System,,Order moved to Lab Processing
+HIST-00146,EL-1030,Coating,2026-06-15T17:02:37,Lab Team,,Order moved to Coating
+HIST-00147,EL-1030,Frame Fitting,2026-06-16T03:02:37,Store Staff,,Order moved to Frame Fitting
+HIST-00148,EL-1031,Order Created,2026-06-14T03:02:37,Ops Team,,Order moved to Order Created
+HIST-00149,EL-1031,Inventory Check,2026-06-14T12:02:37,Store Staff,,Order moved to Inventory Check
+HIST-00150,EL-1031,Lens Allocation,2026-06-14T18:02:37,System,,Order moved to Lens Allocation
+HIST-00151,EL-1031,Lab Processing,2026-06-14T23:02:37,Ops Team,,Order moved to Lab Processing
+HIST-00152,EL-1031,Coating,2026-06-15T02:02:37,Store Staff,,Order moved to Coating
+HIST-00153,EL-1031,Frame Fitting,2026-06-15T08:02:37,System,,Order moved to Frame Fitting
+HIST-00154,EL-1031,Quality Check,2026-06-15T16:02:37,Ops Team,External supplier lead time,Order moved to Quality Check
+HIST-00155,EL-1032,Order Created,2026-06-12T00:02:37,Lab Team,,Order moved to Order Created
+HIST-00156,EL-1032,Inventory Check,2026-06-12T07:02:37,Ops Team,,Order moved to Inventory Check
+HIST-00157,EL-1032,Lens Allocation,2026-06-12T11:02:37,System,,Order moved to Lens Allocation
+HIST-00158,EL-1032,Lab Processing,2026-06-12T21:02:37,System,,Order moved to Lab Processing
+HIST-00159,EL-1032,Coating,2026-06-13T06:02:37,Lab Team,Premium lens index requires procurement,Order moved to Coating
+HIST-00160,EL-1033,Order Created,2026-06-14T16:02:37,Store Staff,,Order moved to Order Created
+HIST-00161,EL-1033,Inventory Check,2026-06-14T19:02:37,System,,Order moved to Inventory Check
+HIST-00162,EL-1033,Lens Allocation,2026-06-15T05:02:37,System,,Order moved to Lens Allocation
+HIST-00163,EL-1033,Lab Processing,2026-06-15T10:02:37,Ops Team,,Order moved to Lab Processing
+HIST-00164,EL-1033,Coating,2026-06-15T17:02:37,Store Staff,,Order moved to Coating
+HIST-00165,EL-1033,Frame Fitting,2026-06-15T19:02:37,Lab Team,,Order moved to Frame Fitting
+HIST-00166,EL-1034,Order Created,2026-06-11T11:02:37,System,,Order moved to Order Created
+HIST-00167,EL-1034,Inventory Check,2026-06-11T17:02:37,Store Staff,,Order moved to Inventory Check
+HIST-00168,EL-1035,Order Created,2026-06-13T23:02:37,System,,Order moved to Order Created
+HIST-00169,EL-1035,Inventory Check,2026-06-14T03:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00170,EL-1035,Lens Allocation,2026-06-14T10:02:37,System,,Order moved to Lens Allocation
+HIST-00171,EL-1035,Lab Processing,2026-06-14T17:02:37,Store Staff,,Order moved to Lab Processing
+HIST-00172,EL-1035,Coating,2026-06-15T01:02:37,Store Staff,,Order moved to Coating
+HIST-00173,EL-1036,Order Created,2026-06-14T07:02:37,Ops Team,,Order moved to Order Created
+HIST-00174,EL-1036,Inventory Check,2026-06-14T14:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00175,EL-1037,Order Created,2026-06-14T17:02:37,System,,Order moved to Order Created
+HIST-00176,EL-1037,Inventory Check,2026-06-15T03:02:37,System,,Order moved to Inventory Check
+HIST-00177,EL-1038,Order Created,2026-06-14T15:02:37,Lab Team,,Order moved to Order Created
+HIST-00178,EL-1038,Inventory Check,2026-06-14T18:02:37,Ops Team,,Order moved to Inventory Check
+HIST-00179,EL-1038,Lens Allocation,2026-06-14T21:02:37,System,,Order moved to Lens Allocation
+HIST-00180,EL-1038,Lab Processing,2026-06-15T04:02:37,Lab Team,,Order moved to Lab Processing
+HIST-00181,EL-1038,Coating,2026-06-15T14:02:37,Lab Team,,Order moved to Coating
+HIST-00182,EL-1039,Order Created,2026-06-12T14:02:37,Ops Team,,Order moved to Order Created
+HIST-00183,EL-1039,Inventory Check,2026-06-13T00:02:37,System,,Order moved to Inventory Check
+HIST-00184,EL-1040,Order Created,2026-06-13T08:02:37,Store Staff,,Order moved to Order Created
+HIST-00185,EL-1040,Inventory Check,2026-06-13T10:02:37,Store Staff,,Order moved to Inventory Check
+HIST-00186,EL-1040,Lens Allocation,2026-06-13T14:02:37,Lab Team,,Order moved to Lens Allocation
+HIST-00187,EL-1040,Lab Processing,2026-06-13T23:02:37,System,,Order moved to Lab Processing
+HIST-00188,EL-1040,Coating,2026-06-14T03:02:37,Ops Team,,Order moved to Coating
+HIST-00189,EL-1040,Frame Fitting,2026-06-14T10:02:37,Lab Team,,Order moved to Frame Fitting
+HIST-00190,EL-1041,Order Created,2026-06-13T17:02:37,System,,Order moved to Order Created
+HIST-00191,EL-1041,Inventory Check,2026-06-13T23:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00192,EL-1041,Lens Allocation,2026-06-14T09:02:37,System,,Order moved to Lens Allocation
+HIST-00193,EL-1042,Order Created,2026-06-11T10:02:37,System,,Order moved to Order Created
+HIST-00194,EL-1042,Inventory Check,2026-06-11T12:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00195,EL-1042,Lens Allocation,2026-06-11T19:02:37,Store Staff,,Order moved to Lens Allocation
+HIST-00196,EL-1042,Lab Processing,2026-06-12T03:02:37,Lab Team,,Order moved to Lab Processing
+HIST-00197,EL-1042,Coating,2026-06-12T05:02:37,System,,Order moved to Coating
+HIST-00198,EL-1042,Frame Fitting,2026-06-12T11:02:37,Ops Team,QC failure triggered rework,Order moved to Frame Fitting
+HIST-00199,EL-1042,Rework Required,2026-06-12T13:02:37,QC Team,QC failure triggered rework,Lens sent back for rework
+HIST-00200,EL-1043,Order Created,2026-06-14T02:02:37,System,,Order moved to Order Created
+HIST-00201,EL-1044,Order Created,2026-06-14T14:02:37,System,,Order moved to Order Created
+HIST-00202,EL-1045,Order Created,2026-06-13T23:02:37,Ops Team,,Order moved to Order Created
+HIST-00203,EL-1045,Inventory Check,2026-06-14T01:02:37,Store Staff,,Order moved to Inventory Check
+HIST-00204,EL-1045,Lens Allocation,2026-06-14T06:02:37,Store Staff,,Order moved to Lens Allocation
+HIST-00205,EL-1045,Lab Processing,2026-06-14T15:02:37,Lab Team,,Order moved to Lab Processing
+HIST-00206,EL-1045,Coating,2026-06-14T23:02:37,Ops Team,,Order moved to Coating
+HIST-00207,EL-1045,Frame Fitting,2026-06-15T07:02:37,Ops Team,,Order moved to Frame Fitting
+HIST-00208,EL-1045,Quality Check,2026-06-15T15:02:37,System,,Order moved to Quality Check
+HIST-00209,EL-1045,Dispatch,2026-06-15T17:02:37,Ops Team,,Order moved to Dispatch
+HIST-00210,EL-1046,Order Created,2026-06-14T15:02:37,Ops Team,,Order moved to Order Created
+HIST-00211,EL-1046,Inventory Check,2026-06-15T01:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00212,EL-1046,Lens Allocation,2026-06-15T10:02:37,System,,Order moved to Lens Allocation
+HIST-00213,EL-1046,Lab Processing,2026-06-15T17:02:37,Ops Team,,Order moved to Lab Processing
+HIST-00214,EL-1046,Coating,2026-06-16T02:02:37,Lab Team,,Order moved to Coating
+HIST-00215,EL-1046,Frame Fitting,2026-06-16T12:02:37,Lab Team,,Order moved to Frame Fitting
+HIST-00216,EL-1046,Quality Check,2026-06-16T18:02:37,System,QC failure triggered rework,Order moved to Quality Check
+HIST-00217,EL-1046,Rework Required,2026-06-16T20:02:37,QC Team,QC failure triggered rework,Lens sent back for rework
+HIST-00218,EL-1047,Order Created,2026-06-14T16:02:37,Ops Team,,Order moved to Order Created
+HIST-00219,EL-1047,Inventory Check,2026-06-14T22:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00220,EL-1047,Lens Allocation,2026-06-15T03:02:37,Lab Team,External supplier lead time,Order moved to Lens Allocation
+HIST-00221,EL-1048,Order Created,2026-06-14T17:02:37,Ops Team,,Order moved to Order Created
+HIST-00222,EL-1048,Inventory Check,2026-06-15T02:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00223,EL-1048,Lens Allocation,2026-06-15T11:02:37,Lab Team,,Order moved to Lens Allocation
+HIST-00224,EL-1049,Order Created,2026-06-14T15:02:37,Lab Team,,Order moved to Order Created
+HIST-00225,EL-1049,Inventory Check,2026-06-14T21:02:37,Store Staff,QC failure triggered rework,Order moved to Inventory Check
+HIST-00226,EL-1049,Rework Required,2026-06-14T23:02:37,QC Team,QC failure triggered rework,Lens sent back for rework
+HIST-00227,EL-1050,Order Created,2026-06-15T00:02:37,System,,Order moved to Order Created
+HIST-00228,EL-1050,Inventory Check,2026-06-15T08:02:37,Lab Team,Premium lens index requires procurement,Order moved to Inventory Check
+HIST-00229,EL-1051,Order Created,2026-06-13T21:02:37,Lab Team,,Order moved to Order Created
+HIST-00230,EL-1051,Inventory Check,2026-06-13T23:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00231,EL-1051,Lens Allocation,2026-06-14T02:02:37,Lab Team,,Order moved to Lens Allocation
+HIST-00232,EL-1051,Lab Processing,2026-06-14T11:02:37,Lab Team,External supplier lead time,Order moved to Lab Processing
+HIST-00233,EL-1052,Order Created,2026-06-13T10:02:37,Ops Team,,Order moved to Order Created
+HIST-00234,EL-1052,Inventory Check,2026-06-13T15:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00235,EL-1052,Lens Allocation,2026-06-14T01:02:37,Lab Team,,Order moved to Lens Allocation
+HIST-00236,EL-1052,Lab Processing,2026-06-14T05:02:37,Store Staff,,Order moved to Lab Processing
+HIST-00237,EL-1053,Order Created,2026-06-14T02:02:37,Ops Team,,Order moved to Order Created
+HIST-00238,EL-1053,Inventory Check,2026-06-14T04:02:37,Ops Team,,Order moved to Inventory Check
+HIST-00239,EL-1053,Lens Allocation,2026-06-14T09:02:37,Store Staff,,Order moved to Lens Allocation
+HIST-00240,EL-1053,Lab Processing,2026-06-14T12:02:37,System,,Order moved to Lab Processing
+HIST-00241,EL-1053,Coating,2026-06-14T19:02:37,System,Premium lens index requires procurement,Order moved to Coating
+HIST-00242,EL-1054,Order Created,2026-06-14T13:02:37,Ops Team,,Order moved to Order Created
+HIST-00243,EL-1054,Inventory Check,2026-06-14T15:02:37,Ops Team,,Order moved to Inventory Check
+HIST-00244,EL-1054,Lens Allocation,2026-06-14T23:02:37,System,,Order moved to Lens Allocation
+HIST-00245,EL-1054,Lab Processing,2026-06-15T08:02:37,Ops Team,,Order moved to Lab Processing
+HIST-00246,EL-1054,Coating,2026-06-15T14:02:37,Lab Team,,Order moved to Coating
+HIST-00247,EL-1054,Frame Fitting,2026-06-15T20:02:37,Store Staff,,Order moved to Frame Fitting
+HIST-00248,EL-1054,Quality Check,2026-06-15T23:02:37,Ops Team,,Order moved to Quality Check
+HIST-00249,EL-1055,Order Created,2026-06-15T00:02:37,Store Staff,,Order moved to Order Created
+HIST-00250,EL-1055,Inventory Check,2026-06-15T04:02:37,System,,Order moved to Inventory Check
+HIST-00251,EL-1055,Lens Allocation,2026-06-15T08:02:37,Store Staff,,Order moved to Lens Allocation
+HIST-00252,EL-1055,Lab Processing,2026-06-15T16:02:37,System,,Order moved to Lab Processing
+HIST-00253,EL-1055,Coating,2026-06-15T20:02:37,Lab Team,,Order moved to Coating
+HIST-00254,EL-1055,Frame Fitting,2026-06-15T22:02:37,Store Staff,,Order moved to Frame Fitting
+HIST-00255,EL-1055,Quality Check,2026-06-16T04:02:37,Store Staff,,Order moved to Quality Check
+HIST-00256,EL-1055,Dispatch,2026-06-16T11:02:37,Lab Team,Premium lens index requires procurement,Order moved to Dispatch
+HIST-00257,EL-1056,Order Created,2026-06-13T16:02:37,System,,Order moved to Order Created
+HIST-00258,EL-1056,Inventory Check,2026-06-13T20:02:37,System,,Order moved to Inventory Check
+HIST-00259,EL-1056,Lens Allocation,2026-06-14T02:02:37,Ops Team,,Order moved to Lens Allocation
+HIST-00260,EL-1056,Lab Processing,2026-06-14T05:02:37,Lab Team,,Order moved to Lab Processing
+HIST-00261,EL-1056,Coating,2026-06-14T09:02:37,System,Premium lens index requires procurement,Order moved to Coating
+HIST-00262,EL-1057,Order Created,2026-06-10T00:02:37,Ops Team,,Order moved to Order Created
+HIST-00263,EL-1057,Inventory Check,2026-06-10T02:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00264,EL-1057,Lens Allocation,2026-06-10T08:02:37,Ops Team,,Order moved to Lens Allocation
+HIST-00265,EL-1057,Lab Processing,2026-06-10T12:02:37,System,,Order moved to Lab Processing
+HIST-00266,EL-1057,Coating,2026-06-10T20:02:37,Lab Team,,Order moved to Coating
+HIST-00267,EL-1057,Frame Fitting,2026-06-10T23:02:37,System,,Order moved to Frame Fitting
+HIST-00268,EL-1057,Quality Check,2026-06-11T02:02:37,Ops Team,,Order moved to Quality Check
+HIST-00269,EL-1057,Dispatch,2026-06-11T06:02:37,System,,Order moved to Dispatch
+HIST-00270,EL-1058,Order Created,2026-06-13T18:02:37,Ops Team,,Order moved to Order Created
+HIST-00271,EL-1058,Inventory Check,2026-06-13T20:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00272,EL-1058,Lens Allocation,2026-06-14T04:02:37,Ops Team,,Order moved to Lens Allocation
+HIST-00273,EL-1058,Lab Processing,2026-06-14T13:02:37,Lab Team,,Order moved to Lab Processing
+HIST-00274,EL-1058,Coating,2026-06-14T20:02:37,Lab Team,,Order moved to Coating
+HIST-00275,EL-1058,Frame Fitting,2026-06-14T22:02:37,Lab Team,,Order moved to Frame Fitting
+HIST-00276,EL-1059,Order Created,2026-06-13T21:02:37,Ops Team,,Order moved to Order Created
+HIST-00277,EL-1059,Inventory Check,2026-06-13T23:02:37,Store Staff,,Order moved to Inventory Check
+HIST-00278,EL-1060,Order Created,2026-06-14T11:02:37,Lab Team,,Order moved to Order Created
+HIST-00279,EL-1061,Order Created,2026-06-13T08:02:37,System,,Order moved to Order Created
+HIST-00280,EL-1061,Inventory Check,2026-06-13T18:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00281,EL-1061,Lens Allocation,2026-06-13T21:02:37,Lab Team,,Order moved to Lens Allocation
+HIST-00282,EL-1061,Lab Processing,2026-06-14T04:02:37,Ops Team,,Order moved to Lab Processing
+HIST-00283,EL-1061,Coating,2026-06-14T09:02:37,Ops Team,,Order moved to Coating
+HIST-00284,EL-1061,Frame Fitting,2026-06-14T18:02:37,Ops Team,,Order moved to Frame Fitting
+HIST-00285,EL-1061,Quality Check,2026-06-15T03:02:37,Lab Team,,Order moved to Quality Check
+HIST-00286,EL-1061,Dispatch,2026-06-15T11:02:37,System,QC failure triggered rework,Order moved to Dispatch
+HIST-00287,EL-1061,Rework Required,2026-06-15T13:02:37,QC Team,QC failure triggered rework,Lens sent back for rework
+HIST-00288,EL-1062,Order Created,2026-06-13T06:02:37,Ops Team,,Order moved to Order Created
+HIST-00289,EL-1062,Inventory Check,2026-06-13T11:02:37,Store Staff,,Order moved to Inventory Check
+HIST-00290,EL-1063,Order Created,2026-06-13T13:02:37,System,,Order moved to Order Created
+HIST-00291,EL-1063,Inventory Check,2026-06-13T23:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00292,EL-1063,Lens Allocation,2026-06-14T02:02:37,Store Staff,,Order moved to Lens Allocation
+HIST-00293,EL-1063,Lab Processing,2026-06-14T04:02:37,Ops Team,,Order moved to Lab Processing
+HIST-00294,EL-1063,Coating,2026-06-14T14:02:37,Ops Team,,Order moved to Coating
+HIST-00295,EL-1063,Frame Fitting,2026-06-14T18:02:37,Lab Team,,Order moved to Frame Fitting
+HIST-00296,EL-1063,Quality Check,2026-06-15T04:02:37,System,QC failure triggered rework,Order moved to Quality Check
+HIST-00297,EL-1063,Rework Required,2026-06-15T06:02:37,QC Team,QC failure triggered rework,Lens sent back for rework
+HIST-00298,EL-1064,Order Created,2026-06-12T17:02:37,Ops Team,,Order moved to Order Created
+HIST-00299,EL-1064,Inventory Check,2026-06-13T02:02:37,Store Staff,,Order moved to Inventory Check
+HIST-00300,EL-1065,Order Created,2026-06-13T22:02:37,System,,Order moved to Order Created
+HIST-00301,EL-1065,Inventory Check,2026-06-14T00:02:37,System,,Order moved to Inventory Check
+HIST-00302,EL-1065,Lens Allocation,2026-06-14T04:02:37,System,,Order moved to Lens Allocation
+HIST-00303,EL-1066,Order Created,2026-06-14T01:02:37,Store Staff,,Order moved to Order Created
+HIST-00304,EL-1066,Inventory Check,2026-06-14T11:02:37,System,,Order moved to Inventory Check
+HIST-00305,EL-1066,Lens Allocation,2026-06-14T17:02:37,Store Staff,,Order moved to Lens Allocation
+HIST-00306,EL-1066,Lab Processing,2026-06-15T01:02:37,Lab Team,,Order moved to Lab Processing
+HIST-00307,EL-1066,Coating,2026-06-15T03:02:37,Ops Team,,Order moved to Coating
+HIST-00308,EL-1066,Frame Fitting,2026-06-15T06:02:37,Store Staff,,Order moved to Frame Fitting
+HIST-00309,EL-1066,Quality Check,2026-06-15T14:02:37,Lab Team,,Order moved to Quality Check
+HIST-00310,EL-1067,Order Created,2026-06-12T15:02:37,Store Staff,,Order moved to Order Created
+HIST-00311,EL-1067,Inventory Check,2026-06-12T18:02:37,System,,Order moved to Inventory Check
+HIST-00312,EL-1067,Lens Allocation,2026-06-12T20:02:37,Lab Team,,Order moved to Lens Allocation
+HIST-00313,EL-1067,Lab Processing,2026-06-13T04:02:37,Ops Team,,Order moved to Lab Processing
+HIST-00314,EL-1067,Coating,2026-06-13T08:02:37,System,,Order moved to Coating
+HIST-00315,EL-1067,Frame Fitting,2026-06-13T15:02:37,System,,Order moved to Frame Fitting
+HIST-00316,EL-1067,Quality Check,2026-06-14T00:02:37,System,,Order moved to Quality Check
+HIST-00317,EL-1067,Dispatch,2026-06-14T08:02:37,Store Staff,QC failure triggered rework,Order moved to Dispatch
+HIST-00318,EL-1067,Rework Required,2026-06-14T10:02:37,QC Team,QC failure triggered rework,Lens sent back for rework
+HIST-00319,EL-1068,Order Created,2026-06-14T17:02:37,Ops Team,,Order moved to Order Created
+HIST-00320,EL-1068,Inventory Check,2026-06-15T00:02:37,Store Staff,,Order moved to Inventory Check
+HIST-00321,EL-1068,Lens Allocation,2026-06-15T04:02:37,System,Lens power not available in-house,Order moved to Lens Allocation
+HIST-00322,EL-1069,Order Created,2026-06-14T10:02:37,Ops Team,,Order moved to Order Created
+HIST-00323,EL-1069,Inventory Check,2026-06-14T15:02:37,Store Staff,,Order moved to Inventory Check
+HIST-00324,EL-1069,Lens Allocation,2026-06-14T17:02:37,Lab Team,,Order moved to Lens Allocation
+HIST-00325,EL-1069,Lab Processing,2026-06-15T02:02:37,System,,Order moved to Lab Processing
+HIST-00326,EL-1069,Coating,2026-06-15T12:02:37,System,,Order moved to Coating
+HIST-00327,EL-1069,Frame Fitting,2026-06-15T17:02:37,Ops Team,,Order moved to Frame Fitting
+HIST-00328,EL-1070,Order Created,2026-06-13T06:02:37,Lab Team,,Order moved to Order Created
+HIST-00329,EL-1070,Inventory Check,2026-06-13T10:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00330,EL-1071,Order Created,2026-06-13T22:02:37,Store Staff,,Order moved to Order Created
+HIST-00331,EL-1071,Inventory Check,2026-06-14T00:02:37,System,,Order moved to Inventory Check
+HIST-00332,EL-1071,Lens Allocation,2026-06-14T02:02:37,Ops Team,,Order moved to Lens Allocation
+HIST-00333,EL-1071,Lab Processing,2026-06-14T07:02:37,Store Staff,,Order moved to Lab Processing
+HIST-00334,EL-1071,Coating,2026-06-14T10:02:37,Store Staff,Lens power not available in-house,Order moved to Coating
+HIST-00335,EL-1072,Order Created,2026-06-14T21:02:37,Store Staff,,Order moved to Order Created
+HIST-00336,EL-1072,Inventory Check,2026-06-15T02:02:37,Store Staff,,Order moved to Inventory Check
+HIST-00337,EL-1072,Lens Allocation,2026-06-15T10:02:37,System,,Order moved to Lens Allocation
+HIST-00338,EL-1072,Lab Processing,2026-06-15T15:02:37,Ops Team,,Order moved to Lab Processing
+HIST-00339,EL-1072,Coating,2026-06-15T17:02:37,Ops Team,,Order moved to Coating
+HIST-00340,EL-1072,Frame Fitting,2026-06-16T03:02:37,Lab Team,,Order moved to Frame Fitting
+HIST-00341,EL-1072,Quality Check,2026-06-16T08:02:37,Lab Team,,Order moved to Quality Check
+HIST-00342,EL-1072,Dispatch,2026-06-16T15:02:37,Ops Team,Lens power not available in-house,Order moved to Dispatch
+HIST-00343,EL-1072,Rework Required,2026-06-16T17:02:37,QC Team,QC failure triggered rework,Lens sent back for rework
+HIST-00344,EL-1073,Order Created,2026-06-14T08:02:37,Ops Team,,Order moved to Order Created
+HIST-00345,EL-1073,Inventory Check,2026-06-14T18:02:37,Ops Team,Premium lens index requires procurement,Order moved to Inventory Check
+HIST-00346,EL-1074,Order Created,2026-06-14T01:02:37,Lab Team,,Order moved to Order Created
+HIST-00347,EL-1074,Inventory Check,2026-06-14T07:02:37,Store Staff,,Order moved to Inventory Check
+HIST-00348,EL-1075,Order Created,2026-06-14T14:02:37,Ops Team,,Order moved to Order Created
+HIST-00349,EL-1075,Inventory Check,2026-06-14T22:02:37,System,,Order moved to Inventory Check
+HIST-00350,EL-1075,Lens Allocation,2026-06-15T00:02:37,Lab Team,,Order moved to Lens Allocation
+HIST-00351,EL-1075,Lab Processing,2026-06-15T08:02:37,Lab Team,,Order moved to Lab Processing
+HIST-00352,EL-1075,Coating,2026-06-15T16:02:37,System,,Order moved to Coating
+HIST-00353,EL-1075,Frame Fitting,2026-06-15T20:02:37,Lab Team,,Order moved to Frame Fitting
+HIST-00354,EL-1075,Quality Check,2026-06-16T04:02:37,Ops Team,,Order moved to Quality Check
+HIST-00355,EL-1075,Dispatch,2026-06-16T14:02:37,System,Lens power not available in-house,Order moved to Dispatch
+HIST-00356,EL-1075,Rework Required,2026-06-16T16:02:37,QC Team,QC failure triggered rework,Lens sent back for rework
+HIST-00357,EL-1076,Order Created,2026-06-14T03:02:37,Ops Team,,Order moved to Order Created
+HIST-00358,EL-1076,Inventory Check,2026-06-14T09:02:37,Ops Team,,Order moved to Inventory Check
+HIST-00359,EL-1076,Lens Allocation,2026-06-14T18:02:37,Store Staff,,Order moved to Lens Allocation
+HIST-00360,EL-1076,Lab Processing,2026-06-15T04:02:37,System,,Order moved to Lab Processing
+HIST-00361,EL-1076,Coating,2026-06-15T12:02:37,Ops Team,,Order moved to Coating
+HIST-00362,EL-1077,Order Created,2026-06-13T10:02:37,Ops Team,,Order moved to Order Created
+HIST-00363,EL-1077,Inventory Check,2026-06-13T16:02:37,Ops Team,,Order moved to Inventory Check
+HIST-00364,EL-1077,Lens Allocation,2026-06-13T23:02:37,Store Staff,,Order moved to Lens Allocation
+HIST-00365,EL-1077,Lab Processing,2026-06-14T08:02:37,Lab Team,,Order moved to Lab Processing
+HIST-00366,EL-1077,Coating,2026-06-14T11:02:37,Ops Team,,Order moved to Coating
+HIST-00367,EL-1077,Frame Fitting,2026-06-14T13:02:37,Lab Team,Lens power not available in-house,Order moved to Frame Fitting
+HIST-00368,EL-1078,Order Created,2026-06-13T04:02:37,Store Staff,,Order moved to Order Created
+HIST-00369,EL-1078,Inventory Check,2026-06-13T07:02:37,Ops Team,,Order moved to Inventory Check
+HIST-00370,EL-1079,Order Created,2026-06-11T08:02:37,Ops Team,,Order moved to Order Created
+HIST-00371,EL-1079,Inventory Check,2026-06-11T17:02:37,Ops Team,,Order moved to Inventory Check
+HIST-00372,EL-1079,Lens Allocation,2026-06-12T00:02:37,Lab Team,,Order moved to Lens Allocation
+HIST-00373,EL-1079,Lab Processing,2026-06-12T02:02:37,Ops Team,,Order moved to Lab Processing
+HIST-00374,EL-1079,Coating,2026-06-12T07:02:37,Store Staff,,Order moved to Coating
+HIST-00375,EL-1080,Order Created,2026-06-14T00:02:37,Ops Team,,Order moved to Order Created
+HIST-00376,EL-1080,Inventory Check,2026-06-14T05:02:37,System,,Order moved to Inventory Check
+HIST-00377,EL-1080,Lens Allocation,2026-06-14T10:02:37,Lab Team,,Order moved to Lens Allocation
+HIST-00378,EL-1080,Lab Processing,2026-06-14T16:02:37,System,,Order moved to Lab Processing
+HIST-00379,EL-1080,Coating,2026-06-15T01:02:37,Lab Team,,Order moved to Coating
+HIST-00380,EL-1080,Frame Fitting,2026-06-15T07:02:37,Lab Team,Premium lens index requires procurement,Order moved to Frame Fitting
+HIST-00381,EL-1080,Rework Required,2026-06-15T09:02:37,QC Team,QC failure triggered rework,Lens sent back for rework
+HIST-00382,EL-1081,Order Created,2026-06-14T15:02:37,System,,Order moved to Order Created
+HIST-00383,EL-1081,Inventory Check,2026-06-15T00:02:37,Store Staff,,Order moved to Inventory Check
+HIST-00384,EL-1081,Lens Allocation,2026-06-15T09:02:37,Lab Team,,Order moved to Lens Allocation
+HIST-00385,EL-1081,Lab Processing,2026-06-15T14:02:37,Lab Team,,Order moved to Lab Processing
+HIST-00386,EL-1081,Coating,2026-06-15T21:02:37,System,QC failure triggered rework,Order moved to Coating
+HIST-00387,EL-1081,Rework Required,2026-06-15T23:02:37,QC Team,QC failure triggered rework,Lens sent back for rework
+HIST-00388,EL-1082,Order Created,2026-06-13T17:02:37,Ops Team,,Order moved to Order Created
+HIST-00389,EL-1082,Inventory Check,2026-06-13T21:02:37,Store Staff,,Order moved to Inventory Check
+HIST-00390,EL-1082,Lens Allocation,2026-06-14T03:02:37,System,QC failure triggered rework,Order moved to Lens Allocation
+HIST-00391,EL-1082,Rework Required,2026-06-14T05:02:37,QC Team,QC failure triggered rework,Lens sent back for rework
+HIST-00392,EL-1083,Order Created,2026-06-10T13:02:37,Ops Team,,Order moved to Order Created
+HIST-00393,EL-1083,Inventory Check,2026-06-10T18:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00394,EL-1083,Lens Allocation,2026-06-10T23:02:37,System,,Order moved to Lens Allocation
+HIST-00395,EL-1083,Lab Processing,2026-06-11T04:02:37,System,,Order moved to Lab Processing
+HIST-00396,EL-1083,Coating,2026-06-11T14:02:37,Lab Team,,Order moved to Coating
+HIST-00397,EL-1083,Frame Fitting,2026-06-11T20:02:37,System,,Order moved to Frame Fitting
+HIST-00398,EL-1083,Quality Check,2026-06-12T05:02:37,System,,Order moved to Quality Check
+HIST-00399,EL-1083,Dispatch,2026-06-12T09:02:37,Lab Team,Lens power not available in-house,Order moved to Dispatch
+HIST-00400,EL-1083,Rework Required,2026-06-12T11:02:37,QC Team,QC failure triggered rework,Lens sent back for rework
+HIST-00401,EL-1084,Order Created,2026-06-13T22:02:37,Ops Team,,Order moved to Order Created
+HIST-00402,EL-1084,Inventory Check,2026-06-14T08:02:37,System,,Order moved to Inventory Check
+HIST-00403,EL-1084,Lens Allocation,2026-06-14T12:02:37,Store Staff,,Order moved to Lens Allocation
+HIST-00404,EL-1084,Lab Processing,2026-06-14T22:02:37,Store Staff,,Order moved to Lab Processing
+HIST-00405,EL-1084,Coating,2026-06-15T01:02:37,Store Staff,,Order moved to Coating
+HIST-00406,EL-1084,Frame Fitting,2026-06-15T03:02:37,System,,Order moved to Frame Fitting
+HIST-00407,EL-1084,Quality Check,2026-06-15T07:02:37,Ops Team,,Order moved to Quality Check
+HIST-00408,EL-1084,Dispatch,2026-06-15T10:02:37,Ops Team,Premium lens index requires procurement,Order moved to Dispatch
+HIST-00409,EL-1085,Order Created,2026-06-14T14:02:37,Ops Team,,Order moved to Order Created
+HIST-00410,EL-1085,Inventory Check,2026-06-15T00:02:37,System,,Order moved to Inventory Check
+HIST-00411,EL-1085,Lens Allocation,2026-06-15T07:02:37,Store Staff,,Order moved to Lens Allocation
+HIST-00412,EL-1085,Lab Processing,2026-06-15T16:02:37,System,,Order moved to Lab Processing
+HIST-00413,EL-1086,Order Created,2026-06-13T20:02:37,Store Staff,,Order moved to Order Created
+HIST-00414,EL-1086,Inventory Check,2026-06-14T06:02:37,System,,Order moved to Inventory Check
+HIST-00415,EL-1086,Lens Allocation,2026-06-14T08:02:37,Store Staff,,Order moved to Lens Allocation
+HIST-00416,EL-1086,Lab Processing,2026-06-14T18:02:37,Lab Team,,Order moved to Lab Processing
+HIST-00417,EL-1086,Coating,2026-06-15T04:02:37,Lab Team,,Order moved to Coating
+HIST-00418,EL-1087,Order Created,2026-06-13T21:02:37,System,Premium lens index requires procurement,Order moved to Order Created
+HIST-00419,EL-1088,Order Created,2026-06-13T12:02:37,Store Staff,,Order moved to Order Created
+HIST-00420,EL-1088,Inventory Check,2026-06-13T15:02:37,Ops Team,,Order moved to Inventory Check
+HIST-00421,EL-1088,Lens Allocation,2026-06-13T20:02:37,Ops Team,,Order moved to Lens Allocation
+HIST-00422,EL-1088,Lab Processing,2026-06-14T06:02:37,Lab Team,,Order moved to Lab Processing
+HIST-00423,EL-1088,Coating,2026-06-14T13:02:37,Lab Team,Lens power not available in-house,Order moved to Coating
+HIST-00424,EL-1089,Order Created,2026-06-14T08:02:37,Store Staff,,Order moved to Order Created
+HIST-00425,EL-1089,Inventory Check,2026-06-14T15:02:37,System,,Order moved to Inventory Check
+HIST-00426,EL-1090,Order Created,2026-06-13T16:02:37,Ops Team,,Order moved to Order Created
+HIST-00427,EL-1090,Inventory Check,2026-06-13T21:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00428,EL-1091,Order Created,2026-06-13T23:02:37,Store Staff,,Order moved to Order Created
+HIST-00429,EL-1091,Inventory Check,2026-06-14T02:02:37,System,,Order moved to Inventory Check
+HIST-00430,EL-1091,Lens Allocation,2026-06-14T10:02:37,System,,Order moved to Lens Allocation
+HIST-00431,EL-1091,Lab Processing,2026-06-14T20:02:37,System,,Order moved to Lab Processing
+HIST-00432,EL-1091,Coating,2026-06-14T22:02:37,Store Staff,,Order moved to Coating
+HIST-00433,EL-1091,Frame Fitting,2026-06-15T02:02:37,Store Staff,External supplier lead time,Order moved to Frame Fitting
+HIST-00434,EL-1091,Rework Required,2026-06-15T04:02:37,QC Team,QC failure triggered rework,Lens sent back for rework
+HIST-00435,EL-1092,Order Created,2026-06-14T19:02:37,System,,Order moved to Order Created
+HIST-00436,EL-1092,Inventory Check,2026-06-15T02:02:37,Store Staff,,Order moved to Inventory Check
+HIST-00437,EL-1093,Order Created,2026-06-13T18:02:37,Store Staff,,Order moved to Order Created
+HIST-00438,EL-1093,Inventory Check,2026-06-13T23:02:37,Ops Team,,Order moved to Inventory Check
+HIST-00439,EL-1093,Lens Allocation,2026-06-14T08:02:37,Lab Team,,Order moved to Lens Allocation
+HIST-00440,EL-1093,Lab Processing,2026-06-14T10:02:37,Store Staff,,Order moved to Lab Processing
+HIST-00441,EL-1093,Coating,2026-06-14T16:02:37,Store Staff,,Order moved to Coating
+HIST-00442,EL-1093,Frame Fitting,2026-06-14T20:02:37,Lab Team,,Order moved to Frame Fitting
+HIST-00443,EL-1093,Quality Check,2026-06-14T22:02:37,Ops Team,,Order moved to Quality Check
+HIST-00444,EL-1094,Order Created,2026-06-12T22:02:37,System,,Order moved to Order Created
+HIST-00445,EL-1094,Inventory Check,2026-06-13T01:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00446,EL-1094,Lens Allocation,2026-06-13T05:02:37,Ops Team,,Order moved to Lens Allocation
+HIST-00447,EL-1095,Order Created,2026-06-14T02:02:37,Lab Team,,Order moved to Order Created
+HIST-00448,EL-1095,Inventory Check,2026-06-14T10:02:37,Ops Team,,Order moved to Inventory Check
+HIST-00449,EL-1095,Lens Allocation,2026-06-14T13:02:37,Lab Team,,Order moved to Lens Allocation
+HIST-00450,EL-1095,Lab Processing,2026-06-14T15:02:37,Store Staff,,Order moved to Lab Processing
+HIST-00451,EL-1095,Coating,2026-06-14T23:02:37,Ops Team,,Order moved to Coating
+HIST-00452,EL-1096,Order Created,2026-06-14T00:02:37,Lab Team,,Order moved to Order Created
+HIST-00453,EL-1096,Inventory Check,2026-06-14T08:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00454,EL-1097,Order Created,2026-06-14T10:02:37,Lab Team,,Order moved to Order Created
+HIST-00455,EL-1097,Inventory Check,2026-06-14T19:02:37,System,,Order moved to Inventory Check
+HIST-00456,EL-1097,Lens Allocation,2026-06-15T00:02:37,Lab Team,,Order moved to Lens Allocation
+HIST-00457,EL-1097,Lab Processing,2026-06-15T10:02:37,System,,Order moved to Lab Processing
+HIST-00458,EL-1097,Coating,2026-06-15T18:02:37,Ops Team,,Order moved to Coating
+HIST-00459,EL-1097,Frame Fitting,2026-06-16T02:02:37,Store Staff,,Order moved to Frame Fitting
+HIST-00460,EL-1098,Order Created,2026-06-14T11:02:37,Ops Team,,Order moved to Order Created
+HIST-00461,EL-1098,Inventory Check,2026-06-14T14:02:37,Store Staff,,Order moved to Inventory Check
+HIST-00462,EL-1098,Lens Allocation,2026-06-14T20:02:37,Ops Team,,Order moved to Lens Allocation
+HIST-00463,EL-1098,Lab Processing,2026-06-15T04:02:37,Ops Team,,Order moved to Lab Processing
+HIST-00464,EL-1098,Coating,2026-06-15T12:02:37,Lab Team,,Order moved to Coating
+HIST-00465,EL-1098,Frame Fitting,2026-06-15T19:02:37,Store Staff,,Order moved to Frame Fitting
+HIST-00466,EL-1098,Quality Check,2026-06-15T22:02:37,Store Staff,External supplier lead time,Order moved to Quality Check
+HIST-00467,EL-1099,Order Created,2026-06-13T23:02:37,System,,Order moved to Order Created
+HIST-00468,EL-1100,Order Created,2026-06-11T18:02:37,Lab Team,Lens power not available in-house,Order moved to Order Created
+HIST-00469,EL-1101,Order Created,2026-06-13T18:02:37,Ops Team,,Order moved to Order Created
+HIST-00470,EL-1101,Inventory Check,2026-06-13T21:02:37,Ops Team,,Order moved to Inventory Check
+HIST-00471,EL-1101,Lens Allocation,2026-06-14T05:02:37,System,,Order moved to Lens Allocation
+HIST-00472,EL-1101,Lab Processing,2026-06-14T15:02:37,System,,Order moved to Lab Processing
+HIST-00473,EL-1101,Coating,2026-06-14T18:02:37,Store Staff,,Order moved to Coating
+HIST-00474,EL-1101,Frame Fitting,2026-06-14T21:02:37,Lab Team,,Order moved to Frame Fitting
+HIST-00475,EL-1101,Quality Check,2026-06-15T07:02:37,Store Staff,External supplier lead time,Order moved to Quality Check
+HIST-00476,EL-1102,Order Created,2026-06-14T06:02:37,System,,Order moved to Order Created
+HIST-00477,EL-1102,Inventory Check,2026-06-14T08:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00478,EL-1102,Lens Allocation,2026-06-14T16:02:37,System,,Order moved to Lens Allocation
+HIST-00479,EL-1102,Lab Processing,2026-06-14T19:02:37,Ops Team,,Order moved to Lab Processing
+HIST-00480,EL-1102,Coating,2026-06-15T05:02:37,Ops Team,,Order moved to Coating
+HIST-00481,EL-1102,Frame Fitting,2026-06-15T13:02:37,Ops Team,,Order moved to Frame Fitting
+HIST-00482,EL-1102,Quality Check,2026-06-15T17:02:37,Lab Team,,Order moved to Quality Check
+HIST-00483,EL-1102,Dispatch,2026-06-15T23:02:37,Lab Team,QC failure triggered rework,Order moved to Dispatch
+HIST-00484,EL-1102,Rework Required,2026-06-16T01:02:37,QC Team,QC failure triggered rework,Lens sent back for rework
+HIST-00485,EL-1103,Order Created,2026-06-14T05:02:37,Ops Team,,Order moved to Order Created
+HIST-00486,EL-1103,Inventory Check,2026-06-14T08:02:37,Ops Team,,Order moved to Inventory Check
+HIST-00487,EL-1103,Lens Allocation,2026-06-14T16:02:37,Lab Team,,Order moved to Lens Allocation
+HIST-00488,EL-1103,Lab Processing,2026-06-15T00:02:37,Lab Team,,Order moved to Lab Processing
+HIST-00489,EL-1103,Coating,2026-06-15T09:02:37,Store Staff,,Order moved to Coating
+HIST-00490,EL-1103,Frame Fitting,2026-06-15T16:02:37,Lab Team,Lens power not available in-house,Order moved to Frame Fitting
+HIST-00491,EL-1104,Order Created,2026-06-13T07:02:37,System,,Order moved to Order Created
+HIST-00492,EL-1104,Inventory Check,2026-06-13T12:02:37,System,,Order moved to Inventory Check
+HIST-00493,EL-1104,Lens Allocation,2026-06-13T15:02:37,Ops Team,,Order moved to Lens Allocation
+HIST-00494,EL-1104,Lab Processing,2026-06-13T21:02:37,Store Staff,,Order moved to Lab Processing
+HIST-00495,EL-1105,Order Created,2026-06-13T14:02:37,Lab Team,,Order moved to Order Created
+HIST-00496,EL-1105,Inventory Check,2026-06-13T22:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00497,EL-1105,Lens Allocation,2026-06-14T07:02:37,Lab Team,,Order moved to Lens Allocation
+HIST-00498,EL-1105,Lab Processing,2026-06-14T15:02:37,Ops Team,,Order moved to Lab Processing
+HIST-00499,EL-1105,Coating,2026-06-14T21:02:37,Lab Team,,Order moved to Coating
+HIST-00500,EL-1105,Frame Fitting,2026-06-15T02:02:37,System,,Order moved to Frame Fitting
+HIST-00501,EL-1105,Quality Check,2026-06-15T09:02:37,Ops Team,,Order moved to Quality Check
+HIST-00502,EL-1105,Dispatch,2026-06-15T17:02:37,Lab Team,Premium lens index requires procurement,Order moved to Dispatch
+HIST-00503,EL-1106,Order Created,2026-06-12T22:02:37,System,,Order moved to Order Created
+HIST-00504,EL-1106,Inventory Check,2026-06-13T03:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00505,EL-1107,Order Created,2026-06-14T08:02:37,Lab Team,,Order moved to Order Created
+HIST-00506,EL-1107,Inventory Check,2026-06-14T16:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00507,EL-1107,Lens Allocation,2026-06-14T19:02:37,Ops Team,,Order moved to Lens Allocation
+HIST-00508,EL-1107,Lab Processing,2026-06-15T05:02:37,Ops Team,,Order moved to Lab Processing
+HIST-00509,EL-1107,Coating,2026-06-15T15:02:37,Store Staff,,Order moved to Coating
+HIST-00510,EL-1107,Frame Fitting,2026-06-16T00:02:37,Ops Team,QC failure triggered rework,Order moved to Frame Fitting
+HIST-00511,EL-1107,Rework Required,2026-06-16T02:02:37,QC Team,QC failure triggered rework,Lens sent back for rework
+HIST-00512,EL-1108,Order Created,2026-06-13T19:02:37,Lab Team,,Order moved to Order Created
+HIST-00513,EL-1108,Inventory Check,2026-06-13T22:02:37,System,,Order moved to Inventory Check
+HIST-00514,EL-1108,Lens Allocation,2026-06-14T07:02:37,Ops Team,,Order moved to Lens Allocation
+HIST-00515,EL-1108,Lab Processing,2026-06-14T13:02:37,Ops Team,,Order moved to Lab Processing
+HIST-00516,EL-1108,Coating,2026-06-14T19:02:37,Ops Team,,Order moved to Coating
+HIST-00517,EL-1108,Frame Fitting,2026-06-15T03:02:37,System,,Order moved to Frame Fitting
+HIST-00518,EL-1108,Quality Check,2026-06-15T06:02:37,System,,Order moved to Quality Check
+HIST-00519,EL-1108,Dispatch,2026-06-15T15:02:37,System,QC failure triggered rework,Order moved to Dispatch
+HIST-00520,EL-1108,Rework Required,2026-06-15T17:02:37,QC Team,QC failure triggered rework,Lens sent back for rework
+HIST-00521,EL-1109,Order Created,2026-06-14T11:02:37,System,,Order moved to Order Created
+HIST-00522,EL-1109,Inventory Check,2026-06-14T21:02:37,Store Staff,,Order moved to Inventory Check
+HIST-00523,EL-1110,Order Created,2026-06-13T17:02:37,Store Staff,,Order moved to Order Created
+HIST-00524,EL-1110,Inventory Check,2026-06-13T20:02:37,Ops Team,,Order moved to Inventory Check
+HIST-00525,EL-1110,Lens Allocation,2026-06-14T03:02:37,Ops Team,,Order moved to Lens Allocation
+HIST-00526,EL-1110,Lab Processing,2026-06-14T05:02:37,System,,Order moved to Lab Processing
+HIST-00527,EL-1110,Coating,2026-06-14T12:02:37,System,,Order moved to Coating
+HIST-00528,EL-1110,Frame Fitting,2026-06-14T15:02:37,Store Staff,,Order moved to Frame Fitting
+HIST-00529,EL-1110,Quality Check,2026-06-14T18:02:37,Lab Team,,Order moved to Quality Check
+HIST-00530,EL-1111,Order Created,2026-06-14T05:02:37,Ops Team,,Order moved to Order Created
+HIST-00531,EL-1111,Inventory Check,2026-06-14T14:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00532,EL-1111,Lens Allocation,2026-06-14T22:02:37,System,,Order moved to Lens Allocation
+HIST-00533,EL-1111,Lab Processing,2026-06-15T08:02:37,Ops Team,,Order moved to Lab Processing
+HIST-00534,EL-1111,Coating,2026-06-15T15:02:37,Store Staff,,Order moved to Coating
+HIST-00535,EL-1112,Order Created,2026-06-14T21:02:37,Store Staff,,Order moved to Order Created
+HIST-00536,EL-1112,Inventory Check,2026-06-15T03:02:37,System,,Order moved to Inventory Check
+HIST-00537,EL-1112,Lens Allocation,2026-06-15T06:02:37,Store Staff,,Order moved to Lens Allocation
+HIST-00538,EL-1112,Lab Processing,2026-06-15T10:02:37,Lab Team,,Order moved to Lab Processing
+HIST-00539,EL-1112,Coating,2026-06-15T16:02:37,Lab Team,QC failure triggered rework,Order moved to Coating
+HIST-00540,EL-1112,Rework Required,2026-06-15T18:02:37,QC Team,QC failure triggered rework,Lens sent back for rework
+HIST-00541,EL-1113,Order Created,2026-06-10T15:02:37,Ops Team,,Order moved to Order Created
+HIST-00542,EL-1113,Inventory Check,2026-06-11T01:02:37,System,,Order moved to Inventory Check
+HIST-00543,EL-1113,Lens Allocation,2026-06-11T08:02:37,System,,Order moved to Lens Allocation
+HIST-00544,EL-1114,Order Created,2026-06-12T12:02:37,System,,Order moved to Order Created
+HIST-00545,EL-1114,Inventory Check,2026-06-12T21:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00546,EL-1114,Lens Allocation,2026-06-13T00:02:37,Lab Team,External supplier lead time,Order moved to Lens Allocation
+HIST-00547,EL-1114,Rework Required,2026-06-13T02:02:37,QC Team,QC failure triggered rework,Lens sent back for rework
+HIST-00548,EL-1115,Order Created,2026-06-14T04:02:37,Store Staff,,Order moved to Order Created
+HIST-00549,EL-1115,Inventory Check,2026-06-14T06:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00550,EL-1115,Lens Allocation,2026-06-14T09:02:37,Ops Team,,Order moved to Lens Allocation
+HIST-00551,EL-1115,Lab Processing,2026-06-14T14:02:37,Ops Team,,Order moved to Lab Processing
+HIST-00552,EL-1115,Coating,2026-06-15T00:02:37,Ops Team,,Order moved to Coating
+HIST-00553,EL-1115,Frame Fitting,2026-06-15T07:02:37,System,Premium lens index requires procurement,Order moved to Frame Fitting
+HIST-00554,EL-1115,Rework Required,2026-06-15T09:02:37,QC Team,QC failure triggered rework,Lens sent back for rework
+HIST-00555,EL-1116,Order Created,2026-06-13T04:02:37,Ops Team,,Order moved to Order Created
+HIST-00556,EL-1116,Inventory Check,2026-06-13T12:02:37,Ops Team,,Order moved to Inventory Check
+HIST-00557,EL-1116,Lens Allocation,2026-06-13T16:02:37,System,,Order moved to Lens Allocation
+HIST-00558,EL-1116,Lab Processing,2026-06-14T00:02:37,Store Staff,,Order moved to Lab Processing
+HIST-00559,EL-1116,Coating,2026-06-14T05:02:37,System,,Order moved to Coating
+HIST-00560,EL-1116,Frame Fitting,2026-06-14T13:02:37,System,,Order moved to Frame Fitting
+HIST-00561,EL-1116,Quality Check,2026-06-14T15:02:37,Ops Team,,Order moved to Quality Check
+HIST-00562,EL-1117,Order Created,2026-06-11T12:02:37,Lab Team,,Order moved to Order Created
+HIST-00563,EL-1117,Inventory Check,2026-06-11T15:02:37,Store Staff,,Order moved to Inventory Check
+HIST-00564,EL-1117,Lens Allocation,2026-06-12T01:02:37,Ops Team,,Order moved to Lens Allocation
+HIST-00565,EL-1117,Lab Processing,2026-06-12T08:02:37,Lab Team,,Order moved to Lab Processing
+HIST-00566,EL-1118,Order Created,2026-06-14T07:02:37,System,,Order moved to Order Created
+HIST-00567,EL-1118,Inventory Check,2026-06-14T10:02:37,Lab Team,,Order moved to Inventory Check
+HIST-00568,EL-1118,Lens Allocation,2026-06-14T19:02:37,Lab Team,,Order moved to Lens Allocation
+HIST-00569,EL-1118,Lab Processing,2026-06-15T03:02:37,System,,Order moved to Lab Processing
+HIST-00570,EL-1119,Order Created,2026-06-13T02:02:37,Lab Team,,Order moved to Order Created
+HIST-00571,EL-1119,Inventory Check,2026-06-13T09:02:37,System,,Order moved to Inventory Check
+HIST-00572,EL-1119,Lens Allocation,2026-06-13T13:02:37,Lab Team,,Order moved to Lens Allocation
+HIST-00573,EL-1119,Lab Processing,2026-06-13T16:02:37,Ops Team,,Order moved to Lab Processing
+HIST-00574,EL-1119,Coating,2026-06-13T23:02:37,Store Staff,,Order moved to Coating
+HIST-00575,EL-1120,Order Created,2026-06-13T11:02:37,Lab Team,,Order moved to Order Created
+HIST-00576,EL-1120,Inventory Check,2026-06-13T14:02:37,Ops Team,,Order moved to Inventory Check
+HIST-00577,EL-1120,Lens Allocation,2026-06-13T21:02:37,Ops Team,,Order moved to Lens Allocation
+HIST-00578,EL-1120,Lab Processing,2026-06-14T07:02:37,System,,Order moved to Lab Processing
+HIST-00579,EL-1120,Coating,2026-06-14T15:02:37,Ops Team,,Order moved to Coating
+HIST-00580,EL-1120,Frame Fitting,2026-06-14T23:02:37,System,Lens power not available in-house,Order moved to Frame Fitting
+HIST-00581,EL-1120,Rework Required,2026-06-15T01:02:37,QC Team,QC failure triggered rework,Lens sent back for rework
+HIST-00582,EL-1001,Frame Fitting,2026-06-14T23:20:57,Ops Team,External supplier lens received late,Procurement completed. Lens received from supplier and moved to fitting stage.
+HIST-00583,EL-1001,Frame Fitting,2026-06-14T23:21:00,Ops Team,External supplier lens received late,Procurement completed. Lens received from supplier and moved to fitting stage.
+HIST-00584,EL-1001,Frame Fitting,2026-06-14T23:21:02,Ops Team,External supplier lens received late,Procurement completed. Lens received from supplier and moved to fitting stage.
+HIST-00585,EL-1001,Frame Fitting,2026-06-14T23:21:03,Ops Team,External supplier lens received late,Procurement completed. Lens received from supplier and moved to fitting stage.
+HIST-00586,EL-1001,Frame Fitting,2026-06-14T23:21:03,Ops Team,External supplier lens received late,Procurement completed. Lens received from supplier and moved to fitting stage.
+HIST-00587,EL-1001,Frame Fitting,2026-06-14T23:21:04,Ops Team,External supplier lens received late,Procurement completed. Lens received from supplier and moved to fitting stage.
+HIST-00588,EL-1001,Frame Fitting,2026-06-14T23:21:18,Ops Team,External supplier lens received late,Procurement completed. Lens received from supplier and moved to fitting stage.
+HIST-00589,EL-1001,string,2026-06-14T23:23:16,Ops Team,,Order moved to string
+HIST-00590,EL-1001,Quality Check,2026-06-15T08:07:25,Ops Team,,Order moved to Quality Check
+HIST-00591,EL-1019,QC Failed,2026-06-15T11:34:44,Ops Team,Lens coating defect found,QC failure triggered lens rework/reorder workflow.
+HIST-00592,EL-1121,Order Created,2026-06-15T13:58:15,Demo Operator,,Order intake completed.
+HIST-00593,EL-1122,Order Created,2026-06-15T14:02:43,Demo Operator,,Order intake completed.

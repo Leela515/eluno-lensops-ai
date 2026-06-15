@@ -1,0 +1,49 @@
+inventory_id,lens_type,lens_index,coating,min_power,max_power,quantity,store_location,supplier_type,supplier_name,lead_time_days,reorder_level
+INV-0001,Single Vision,1.56,Standard,-4.0,2.0,141,Koramangala,In-House,In-House,0,20
+INV-0002,Single Vision,1.56,Anti Glare,-4.0,2.0,91,HSR Layout,In-House,In-House,0,20
+INV-0003,Single Vision,1.56,Blue Cut,-6.0,4.0,146,HSR Layout,In-House,In-House,0,20
+INV-0004,Single Vision,1.56,Photochromic,-4.0,2.0,27,HSR Layout,In-House,In-House,0,8
+INV-0005,Single Vision,1.60,Standard,-4.0,4.0,87,HSR Layout,In-House,In-House,0,20
+INV-0006,Single Vision,1.60,Anti Glare,-4.0,4.0,131,Whitefield,In-House,In-House,0,20
+INV-0007,Single Vision,1.60,Blue Cut,-5.0,4.0,88,Koramangala,In-House,In-House,0,20
+INV-0008,Single Vision,1.60,Photochromic,-5.0,3.0,0,Indiranagar,External,Essilor,5,8
+INV-0009,Single Vision,1.67,Standard,-7.0,3.0,13,HSR Layout,In-House,In-House,0,8
+INV-0010,Single Vision,1.67,Anti Glare,-8.0,4.0,24,Koramangala,In-House,In-House,0,8
+INV-0011,Single Vision,1.67,Blue Cut,-8.0,5.0,16,Whitefield,In-House,In-House,0,8
+INV-0012,Single Vision,1.67,Photochromic,-8.0,4.0,34,HSR Layout,In-House,In-House,0,8
+INV-0013,Single Vision,1.74,Standard,-7.0,5.0,35,Koramangala,In-House,In-House,0,8
+INV-0014,Single Vision,1.74,Anti Glare,-6.0,3.0,12,HSR Layout,In-House,In-House,0,8
+INV-0015,Single Vision,1.74,Blue Cut,-7.0,3.0,14,Indiranagar,In-House,In-House,0,8
+INV-0016,Single Vision,1.74,Photochromic,-7.0,4.0,6,Whitefield,In-House,In-House,0,8
+INV-0017,Progressive,1.56,Standard,-8.0,4.0,23,Koramangala,In-House,In-House,0,8
+INV-0018,Progressive,1.56,Anti Glare,-6.0,4.0,13,HSR Layout,In-House,In-House,0,8
+INV-0019,Progressive,1.56,Blue Cut,-6.0,5.0,10,Indiranagar,In-House,In-House,0,8
+INV-0020,Progressive,1.56,Photochromic,-7.0,4.0,10,Koramangala,In-House,In-House,0,8
+INV-0021,Progressive,1.60,Standard,-8.0,5.0,35,Koramangala,In-House,In-House,0,8
+INV-0022,Progressive,1.60,Anti Glare,-8.0,3.0,3,Koramangala,In-House,In-House,0,8
+INV-0023,Progressive,1.60,Blue Cut,-7.0,3.0,25,Indiranagar,In-House,In-House,0,8
+INV-0024,Progressive,1.60,Photochromic,-8.0,5.0,20,Whitefield,In-House,In-House,0,8
+INV-0025,Progressive,1.67,Standard,-6.0,4.0,25,Indiranagar,In-House,In-House,0,8
+INV-0026,Progressive,1.67,Anti Glare,-8.0,3.0,16,Koramangala,In-House,In-House,0,8
+INV-0027,Progressive,1.67,Blue Cut,-6.0,4.0,27,Koramangala,In-House,In-House,0,8
+INV-0028,Progressive,1.67,Photochromic,-8.0,5.0,14,Whitefield,In-House,In-House,0,8
+INV-0029,Progressive,1.74,Standard,-8.0,3.0,5,Indiranagar,In-House,In-House,0,8
+INV-0030,Progressive,1.74,Anti Glare,-6.0,4.0,10,HSR Layout,In-House,In-House,0,8
+INV-0031,Progressive,1.74,Blue Cut,-7.0,5.0,24,Whitefield,In-House,In-House,0,8
+INV-0032,Progressive,1.74,Photochromic,-7.0,5.0,33,HSR Layout,In-House,In-House,0,8
+INV-0033,Bifocal,1.56,Standard,-6.0,4.0,7,Koramangala,In-House,In-House,0,8
+INV-0034,Bifocal,1.56,Anti Glare,-4.0,3.0,21,Whitefield,In-House,In-House,0,8
+INV-0035,Bifocal,1.56,Blue Cut,-5.0,2.0,10,Koramangala,In-House,In-House,0,8
+INV-0036,Bifocal,1.56,Photochromic,-4.0,4.0,32,HSR Layout,In-House,In-House,0,8
+INV-0037,Bifocal,1.60,Standard,-6.0,4.0,19,Indiranagar,In-House,In-House,0,8
+INV-0038,Bifocal,1.60,Anti Glare,-5.0,2.0,9,HSR Layout,In-House,In-House,0,8
+INV-0039,Bifocal,1.60,Blue Cut,-5.0,2.0,20,HSR Layout,In-House,In-House,0,8
+INV-0040,Bifocal,1.60,Photochromic,-5.0,2.0,23,HSR Layout,In-House,In-House,0,8
+INV-0041,Bifocal,1.67,Standard,-6.0,3.0,15,HSR Layout,In-House,In-House,0,8
+INV-0042,Bifocal,1.67,Anti Glare,-8.0,5.0,31,Indiranagar,In-House,In-House,0,8
+INV-0043,Bifocal,1.67,Blue Cut,-6.0,4.0,8,Indiranagar,In-House,In-House,0,8
+INV-0044,Bifocal,1.67,Photochromic,-6.0,5.0,16,Whitefield,In-House,In-House,0,8
+INV-0045,Bifocal,1.74,Standard,-6.0,5.0,13,Indiranagar,In-House,In-House,0,8
+INV-0046,Bifocal,1.74,Anti Glare,-7.0,5.0,19,Koramangala,In-House,In-House,0,8
+INV-0047,Bifocal,1.74,Blue Cut,-6.0,4.0,28,HSR Layout,In-House,In-House,0,8
+INV-0048,Bifocal,1.74,Photochromic,-8.0,3.0,15,Koramangala,In-House,In-House,0,8
