@@ -193,6 +193,18 @@ function formatHours(value: number | undefined): string {
   return Number.isFinite(value) ? `${value} hrs` : "Calculating...";
 }
 
+function slaLabel(remainingHours: number): string {
+  return remainingHours < 0 ? "SLA overdue" : "SLA remaining";
+}
+
+function formatSlaHours(remainingHours: number, compact = false): string {
+  const hours = `${Math.abs(remainingHours)}h`;
+  if (remainingHours < 0) {
+    return compact ? `Overdue ${hours}` : hours;
+  }
+  return compact ? `${hours} left` : hours;
+}
+
 function formatCompletion(value: string | undefined): string {
   if (!value) return "Calculating...";
   const date = new Date(value);
@@ -637,7 +649,7 @@ export default function Home() {
                       </td>
                       <td>
                         <span className={order.remaining_hours < 0 ? "sla-negative" : "table-primary"}>
-                          {order.remaining_hours}h
+                          {formatSlaHours(order.remaining_hours, true)}
                         </span>
                       </td>
                       <td>
@@ -882,7 +894,7 @@ export default function Home() {
             <div className="modal-content">
               <div className="modal-metrics">
                 <ModalMetric label="Breach probability" value={`${Math.round(selectedOrder.breach_probability * 100)}%`} />
-                <ModalMetric label="SLA remaining" value={`${selectedOrder.remaining_hours}h`} />
+                <ModalMetric label={slaLabel(selectedOrder.remaining_hours)} value={formatSlaHours(selectedOrder.remaining_hours)} />
                 <ModalMetric label="Predicted TAT" value={formatHours(selectedOrder.predicted_total_tat_hours)} />
                 <ModalMetric label="Time in stage" value={`${selectedOrder.hours_in_current_stage}h`} />
               </div>

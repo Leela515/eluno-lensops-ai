@@ -5,6 +5,9 @@ import joblib
 
 
 class PredictionEngine:
+    HIGH_RISK_THRESHOLD = 0.95
+    MEDIUM_RISK_THRESHOLD = 0.75
+
     def __init__(self):
         base_dir = Path(__file__).resolve().parent.parent
         breach_model_path = base_dir / "models" / "sla_breach_model.pkl"
@@ -32,10 +35,10 @@ class PredictionEngine:
         breach_probability = float(self.breach_model.predict_proba(X)[0][1])
         risk_score = round(breach_probability * 100)
 
-        if breach_probability >= 0.8:
+        if breach_probability >= self.HIGH_RISK_THRESHOLD:
             risk_level = "HIGH"
             recommended_action = "Escalate immediately and prioritize procurement/lab processing."
-        elif breach_probability >= 0.5:
+        elif breach_probability >= self.MEDIUM_RISK_THRESHOLD:
             risk_level = "MEDIUM"
             recommended_action = "Monitor closely and follow up with lab or procurement team."
         else:
